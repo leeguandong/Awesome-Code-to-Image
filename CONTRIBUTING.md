@@ -33,3 +33,9 @@ git diff --check
 - 对图像重建工作，请说明怎样执行或渲染输出。通用界面编程、代码截图美化和仅调用图像 API 的脚本超出本表的范围。
 - 有英文逗号的 CSV 单元格请用双引号包裹。表格内容保持单行并避开竖线字符。
 - 修改 [绘图示例](examples/lake.py) 后运行 `python3 examples/lake.py`，同时更新 SVG 并检查浏览器预览。
+
+## 三条路线的维护
+
+新增或更新条目时，检查 [研究路线](docs/tracks.md) 是否需要调整。可重放的程序、正式权重和演示页要分别标注。报告实验时写清上游版本、输入、运行环境、实际观测值与验证边界。仅执行示例或单元测试时，避免把结果写成模型性能。
+
+修改遮挡对照示例后运行 `python3 examples/occlusion.py`，安装 Pillow 和 librsvg 的命令行工具后用 `python3 examples/occlusion.py --check` 验证。其他论文更新只需执行上面的目录检查。
