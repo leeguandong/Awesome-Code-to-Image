@@ -1,11 +1,11 @@
-<h1 align="center">Awesome-Code2Image</h1>
+<h1 align="center">Awesome-Code-to-Image</h1>
 <p align="center">
   <b>Code-driven image generation and editing · 代码生图与编辑资源精选</b>
 </p>
 <p align="center">
-  <a href="https://github.com/leeguandong/Awesome-Code2Image/stargazers"><img src="https://img.shields.io/github/stars/leeguandong/Awesome-Code2Image.svg?style=popout-square" alt="GitHub stars"></a>
-  <a href="https://github.com/leeguandong/Awesome-Code2Image/issues"><img src="https://img.shields.io/github/issues/leeguandong/Awesome-Code2Image.svg?style=popout-square" alt="GitHub issues"></a>
-  <a href="https://github.com/leeguandong/Awesome-Code2Image/forks"><img src="https://img.shields.io/github/forks/leeguandong/Awesome-Code2Image.svg?style=popout-square" alt="GitHub forks"></a>
+  <a href="https://github.com/leeguandong/Awesome-Code-to-Image/stargazers"><img src="https://img.shields.io/github/stars/leeguandong/Awesome-Code-to-Image.svg?style=popout-square" alt="GitHub stars"></a>
+  <a href="https://github.com/leeguandong/Awesome-Code-to-Image/issues"><img src="https://img.shields.io/github/issues/leeguandong/Awesome-Code-to-Image.svg?style=popout-square" alt="GitHub issues"></a>
+  <a href="https://github.com/leeguandong/Awesome-Code-to-Image/forks"><img src="https://img.shields.io/github/forks/leeguandong/Awesome-Code-to-Image.svg?style=popout-square" alt="GitHub forks"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache--2.0-blue.svg" alt="Apache 2.0"></a>
 </p>
 
@@ -31,7 +31,7 @@
 
 ## 怎样选第一篇 / Start here
 
-**Code2Image** 研究怎样用可执行的程序或可渲染的图形描述来画图。选方法时先问一个问题，改完代码重新渲染，能得到最终图、用于控制构图的草稿，还是参考图的重建版本？
+**Code-to-Image** 研究怎样用可执行的程序或可渲染的图形描述来画图。选方法时先问一个问题，改完代码重新渲染，能得到最终图、用于控制构图的草稿，还是参考图的重建版本？
 
 | 你的目标 | 推荐起点 | 先检查什么 |
 | --- | --- | --- |
@@ -228,7 +228,7 @@
 
 | GitHub | 适合继续查找的内容 |
 | --- | --- |
-| [Awesome-Code-to-Image](https://github.com/lyc61c/Awesome-Code-to-Image) | 按生成范式索引代码生图论文、示例图与 BibTeX 引用 |
+| [Awesome-Code-to-Image · lyc61c](https://github.com/lyc61c/Awesome-Code-to-Image) | 按生成范式索引代码生图论文、示例图与 BibTeX 引用 |
 | [Awesome-Code2Generation](https://github.com/boyuh/Awesome-Code2Generation) | 代码生成图像、视频和音频的全景索引 |
 | [Awesome-SVG-Generation](https://github.com/sdnylc/Awesome-SVG-Generation) | 矢量结构、路径表示和 SVG 生成 |
 | [Awesome-Visual-Coding](https://github.com/kissshhot/Awesome-Visual-Coding) | 截图还原、设计转代码、视觉反馈与评测 |
@@ -236,11 +236,11 @@
 | [Awesome Visual Document Generation](https://github.com/CIawevy/awesome-visual-document-generation) | 幻灯片、海报和文档生成 |
 | [Awesome-Code-World-Models](https://github.com/pinglmlcv/Awesome-Code-World-Models) | 用程序表示场景状态及变化 |
 
-**同系列** · [中文图像生成](https://github.com/leeguandong/Awesome-Chinese-Stable-Diffusion) · [图像文字编辑](https://github.com/leeguandong/Awesome-Text-Editing) · [主体定制](https://github.com/leeguandong/Awesome-ID-Customization) · [DiT Cache](https://github.com/leeguandong/Awesome-DIT-Cache)
+**同系列** · [代码生视频](https://github.com/leeguandong/Awesome-Code-to-Video) · [中文图像生成](https://github.com/leeguandong/Awesome-Chinese-Stable-Diffusion) · [图像文字编辑](https://github.com/leeguandong/Awesome-Text-Editing) · [主体定制](https://github.com/leeguandong/Awesome-ID-Customization) · [DiT Cache](https://github.com/leeguandong/Awesome-DIT-Cache)
 
 ## Contributing
 
-欢迎通过 [Issues](https://github.com/leeguandong/Awesome-Code2Image/issues) 或 PR 补充论文和公开资源，也欢迎报告失效链接。请附论文原文、代码表示、最终产物和作者链接，详见 [贡献指南](CONTRIBUTING.md)。
+欢迎通过 [Issues](https://github.com/leeguandong/Awesome-Code-to-Image/issues) 或 PR 补充论文和公开资源，也欢迎报告失效链接。请附论文原文、代码表示、最终产物和作者链接，详见 [贡献指南](CONTRIBUTING.md)。
 
 ## License
 

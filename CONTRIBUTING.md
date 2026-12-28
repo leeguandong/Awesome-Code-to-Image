@@ -1,4 +1,4 @@
-# Contributing to Awesome-Code2Image
+# Contributing to Awesome-Code-to-Image
 
 欢迎通过 Issue 提供论文或修正链接。请给出论文标题、作者来源、输入、由程序实际控制的视觉元素，以及运行后能拿到的文件。中文或英文均可。
 

@@ -1,4 +1,4 @@
-# Code2Image 的三条研究路线
+# Code-to-Image 的三条研究路线
 
 [返回论文目录](../README.md#catalog) · [完整 CSV](../data/papers.csv) · [编辑试题](research/2026-12-27.md#test)
 
@@ -117,4 +117,4 @@ python3 examples/occlusion.py --check
 | [SliDer](https://github.com/adamhazimeh/SliDer) | 已有 [Slide2SVG](https://huggingface.co/datasets/ahazimeh/slide2svg) 数据，仓库将实现标为待发布 | 核实源码、模型和可编辑文本的示例 |
 | [Code as Pixels](https://github.com/Hongyang-Du/code_as_pixels) | 已有实现与运行轨迹 | 新增采样方式或主干支持时，区分单元检查与完整推理 |
 
-**扩展阅读** · [Vector Graphics Generation 综述](https://arxiv.org/abs/2612.27804)讨论程序结构、反馈与评价。[Awesome-Code-to-Image](https://github.com/lyc61c/Awesome-Code-to-Image) 和 [Awesome-Code2Generation](https://github.com/boyuh/Awesome-Code2Generation) 适合交叉检索候选。清单中的论文日期、实现和数据分别向原始来源核对。
+**扩展阅读** · [Vector Graphics Generation 综述](https://arxiv.org/abs/2612.27804)讨论程序结构、反馈与评价。[Awesome-Code-to-Image · lyc61c](https://github.com/lyc61c/Awesome-Code-to-Image) 和 [Awesome-Code2Generation](https://github.com/boyuh/Awesome-Code2Generation) 适合交叉检索候选。清单中的论文日期、实现和数据分别向原始来源核对。
